@@ -6,7 +6,7 @@ The extension is published under GNU LGPL v3 open source license
 # Introduction
 This extension adds support for **DB2** .sql file.
 It manages the following aspects:
-* Create objects and links for the following 
+* Create property for the following 
 * Parse ***.sql**  file
 It manages the following aspects:
 * Create property following DB2 Ref oracle code specification:
