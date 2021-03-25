@@ -9,7 +9,7 @@ It manages the following aspects:
 * Create property for the following 
 * Parse ***.sql**  file
 It manages the following aspects:
-* Create property following DB2 Ref oracle code specification:
+* Create property for following DB2 Ref in sql code to help oracle code specification:
   - Modified Built In functions between DB2 & Oracle
   - Modified Data Types  between DB2 & Oracle
     Modified language expressions between DB2 & Oracle
@@ -17,7 +17,7 @@ It manages the following aspects:
 
   
 # In what situation should you install this extension?
-This extension is client specific User community extension,  When your  application needs DB2 to Oracle migration, and has **.SQL** file especially need to capture listed of code lines need to be refactored & migration progress and sizing.
+This extension is client specific User community extension,  When your  application needs DB2 to Oracle migration, and has **.SQL** file especially need to capture listed of code lines need to be refactored during migration progress and sizing.
 
 ## Use cases
 
@@ -87,10 +87,9 @@ Following Warning message is harmless (and expected): you should ignore them
 * Check Analysis Unit content
   * properties created will be reported in the log. The content will also reflect this.
     
-Sample AU content:
-![](https://github.com/CAST-Extend/com.castsoftware.labs.db2oraclemigration/blob/master/gosudeploy.png)
 
 # What results can you expect?
+Support for oracle Db2 migration and code reference line
 
 Properties will be created  as follow:
 
@@ -98,7 +97,7 @@ Properties will be created  as follow:
 
 
 ## List of links between custom objects
-none
+None
 
 ## Sample graphical view in Enlighten
 
