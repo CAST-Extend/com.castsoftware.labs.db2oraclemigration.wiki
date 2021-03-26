@@ -67,13 +67,13 @@ Once registered (Manage Extension with Server Manager), this extension need manu
 
 ## Source preparation and analysis configuration instructions
 none.       
-the extension will work both at analysis level (during UA analysis) as well as at application level (after all analyzers)
+the extension will work  at application level (after all analyzers)
 
 
-## Analysis processing
+## Analysis  processing
 SQL
 Analysis will be conducted as follow:       
-* The UA analyzer will run on the selected source code, and db2oracle extension will be called to process the basic DB2 sql language types.
+* The UA analyzer will run on the selected source code for configured design pattern, and db2oracle extension will be called to process the basic DB2 sql language types.
   * 
 ## Checks to be performed upon analysis
 
