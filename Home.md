@@ -7,7 +7,9 @@ The extension is published under GNU LGPL v3 open source license
 This extension adds support for **DB2** .sql file.
 It manages the following aspects:
 * Create property for the code line to address the modified specification of DB2 to Oracle 
-* Parse ***.sql**  file
+* Application reference pattern  ***.sql**  file
+* Reference pattern  pre-defined in  xml config  file of the extension.
+
 It manages the following aspects:
 * Create property for following DB2 Ref in sql code to help oracle code specification:
   - Modified Built In functions between DB2 & Oracle
