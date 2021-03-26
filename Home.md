@@ -68,8 +68,7 @@ Once registered (Manage Extension with Server Manager), this extension process .
 # Operation instructions
 
 ## Source preparation and analysis configuration instructions
-none.       
-the extension will work  at application level (after all analyzers)
+Extension  will work  at application level (after all analyzers)
 
 
  
