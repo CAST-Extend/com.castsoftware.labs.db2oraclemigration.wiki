@@ -57,7 +57,7 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 
 # Configuration instructions
 
-Once registered (Manage Extension with Server Manager), this extension need manual add UA analysis unit  to  process  Db2Oracle migration analysis.
+Once registered (Manage Extension with Server Manager), this extension process .SQL Db2Oracle migration after analysis in Application unit.
 ![](https://github.com/CAST-Extend/com.castsoftware.labs.db2oraclemigration/master/ibmdb.png)
 
 * Save settings
@@ -70,11 +70,7 @@ none.
 the extension will work  at application level (after all analyzers)
 
 
-## Analysis  processing
-SQL
-Analysis will be conducted as follow:       
-* The UA analyzer will run on the selected source code for configured design pattern, and db2oracle extension will be called to process the basic DB2 sql language types.
-  * 
+ 
 ## Checks to be performed upon analysis
 
 As for any analysis, the following checks must be performed in order to ensure correct results:       
@@ -118,8 +114,8 @@ None
 
 
 # Limitations and potential enhancements
-
-Limitation  Db2oraclemigration will scan db2 *.sql file only
+Dependency  : SQL Analyzer and AIP 8.3.3
+Limitation :  Db2oraclemigration will scan db2 *.sql file only
 
 Below Db2oraclemigration file extension is for code reference and modernization support only.
 None
