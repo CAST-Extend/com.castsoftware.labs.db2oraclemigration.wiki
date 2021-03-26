@@ -74,20 +74,20 @@ the extension will work  at application level (after all analyzers)
 ## Checks to be performed upon analysis
 
 As for any analysis, the following checks must be performed in order to ensure correct results:       
-* Check the logs described above:
+* Check the product SQL Analyzer logs described above:
   * Errors should be fixed.
   * Warning messages should be explained or fixed        
 Following Warning message is harmless (and expected): you should ignore them         
 > Warning	MODULMSG ; Job execution	<a message ...>         
 
-* Check Analysis Unit content
+* Check Application Unit content
   * properties created will be reported in the log. The content will also reflect this.
     
 
 # What results can you expect?
 Support for oracle Db2 migration and code reference line
 
-Properties will be created  as follow:
+
 
 ## List of custom objects: 
 None
@@ -118,7 +118,7 @@ Dependency  : SQL Analyzer and AIP 8.3.3
 Limitation :  Db2oraclemigration will scan db2 *.sql file only
 
 Below Db2oraclemigration file extension is for code reference and modernization support only.
-None
+
 
 # Versions
 
