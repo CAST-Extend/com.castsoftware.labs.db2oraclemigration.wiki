@@ -126,6 +126,6 @@ None
 
 # Versions
 
-## Version 3.0.0 Release Notes
+## Version 1.0.0 Release Notes
 *  First public version
 
