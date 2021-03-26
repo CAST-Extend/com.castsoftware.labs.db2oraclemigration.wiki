@@ -104,8 +104,12 @@ None
 
 
 ## List of quality rules 
-
-
+*  Built-in SQL Functions need to be refactored.
+*  Converting SQL language elements variations from DB2 to oracle.
+*  Datetime interval expressions need to be refactored.
+*  Data Types variations  from DB2 to Oracle.
+*  SELECT Statements from DB2 to Oracle need to be refactored.
+*  CREATE TABLE statement from DB2 to Oracle need to be refactored
 
 
 # Known issues
@@ -122,6 +126,6 @@ None
 
 # Versions
 
-## Version 2.1.0 Release Notes
+## Version 3.0.0 Release Notes
 *  First public version
 
