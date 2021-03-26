@@ -93,14 +93,14 @@ Support for oracle Db2 migration and code reference line
 
 Properties will be created  as follow:
 
-## List of custom objects None:
-
-
-## List of links between custom objects
+## List of custom objects: 
 None
 
-## Sample graphical view in Enlighten
 
+## List of links between custom objects:
+None
+
+## Sample graphical view in Enlighten:
 
 
 ## List of quality rules 
@@ -114,14 +114,14 @@ None
 
 # Known issues
 
-- none reported
+- None reported
 
 
 # Limitations and potential enhancements
 
-Limitation  Db2oraclemigration  *.sql file only
+Limitation  Db2oraclemigration will scan db2 *.sql file only
 
-Below Db2oraclemigration file extension are not supported by current extension.
+Below Db2oraclemigration file extension is for code reference and modernization support only.
 None
 
 # Versions
