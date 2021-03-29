@@ -88,9 +88,8 @@ Extension  will work  at application level (after all analyzers)
 
 # What results can you expect?
 Support for oracle Db2 migration and code reference line
-
 ![](https://github.com/CAST-Extend/com.castsoftware.labs.db2oraclemigration/blob/master/fetchCapture.PNG)
-
+![](https://github.com/CAST-Extend/com.castsoftware.labs.db2oraclemigration/blob/master/dashboard.PNG)
 ## List of custom objects: 
 None
 
