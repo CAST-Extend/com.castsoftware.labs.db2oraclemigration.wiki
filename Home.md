@@ -76,14 +76,10 @@ Extension  will work  at application level (after all analyzers)
 
 
  
-## Checks to be performed upon analysis
-
-As for any analysis, the following checks must be performed in order to ensure correct results:       
-* Check the product SQL Analyzer logs described above:
-  * Errors should be fixed.
-  * Warning messages should be explained or fixed        
-Following Warning message is harmless (and expected): you should ignore them         
-> Warning	MODULMSG ; Job execution	<a message ...>         
+## Analysis Dependency 
+    
+    product SQL Analyzer >= 2.1.0
+   
 
 * Check Application Unit content
    ![](https://github.com/CAST-Extend/com.castsoftware.labs.db2oraclemigration/blob/master/log.png)
