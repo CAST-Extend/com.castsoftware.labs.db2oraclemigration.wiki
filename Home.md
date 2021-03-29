@@ -10,7 +10,7 @@ It manages the following aspects:
 * Application reference pattern  ***.sql**  file
 * Reference pattern  pre-defined in  xml config  file of the extension. 
   Define the following in config 
-	* RegexPattern (Default /as per client code)
+	* RegexPattern (Default)
         * propertyname (pre-defined in the extension) 
         * Rulename(pre-defined in the extension) 
 
