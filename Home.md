@@ -8,11 +8,12 @@ This extension adds support for **DB2** .sql file.
 It manages the following aspects:
 * Create property for the code line to address the modified specification of DB2 to Oracle 
 * Application reference pattern  ***.sql**  file
-* Reference pattern  pre-defined in  xml config  file of the extension.
+* Reference pattern  pre-defined in  xml config  file of the extension. 
   Define the following in config 
 	* RegexPattern (Default /as per client code)
         * propertyname (pre-defined in the extension) 
         * Rulename(pre-defined in the extension) 
+
 It manages the following aspects:
 * Create property for following DB2 Ref in sql code to help oracle code specification:
   - Modified Built In functions between DB2 & Oracle
@@ -91,7 +92,7 @@ Following Warning message is harmless (and expected): you should ignore them
 # What results can you expect?
 Support for oracle Db2 migration and code reference line
 
-
+https://github.com/CAST-Extend/com.castsoftware.labs.db2oraclemigration/blob/master/fetchCapture.PNG
 
 ## List of custom objects: 
 None
