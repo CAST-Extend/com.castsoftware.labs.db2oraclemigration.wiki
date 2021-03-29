@@ -86,6 +86,7 @@ Following Warning message is harmless (and expected): you should ignore them
 > Warning	MODULMSG ; Job execution	<a message ...>         
 
 * Check Application Unit content
+   https://github.com/CAST-Extend/com.castsoftware.labs.db2oraclemigration/blob/master/log.png
   * properties created will be reported in the log. The content will also reflect this.
     
 
