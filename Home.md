@@ -120,6 +120,6 @@ Below Db2oraclemigration file extension is for code reference and modernization 
 
 # Versions
 
-## Version 2.2.1 Release Notes
+## Version 2.3.0 Release Notes
 *  First public version
 
