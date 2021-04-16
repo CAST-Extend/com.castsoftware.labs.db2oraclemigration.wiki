@@ -123,3 +123,6 @@ Below Db2oraclemigration file extension is for code reference and modernization 
 ## Version 2.3.0 Release Notes
 *  First public version
 
+## Version 2.3.1 Release Notes
+*  Rules and property to added to specific sql script object
+
