@@ -4,7 +4,7 @@ Welcome to the com.castsoftware.labs.db2oraclemigration wiki!
 The extension is published under GNU LGPL v3 open source license
 
 # Introduction
-This extension adds support for **DB2** .sql file.
+This extension adds support for **DB2** .sql , *.java , *.properties file.
 It manages the following aspects:
 * Create property for the code line to address the modified specification of DB2 to Oracle 
 * Application reference pattern  ***.sql**  file
@@ -126,8 +126,8 @@ None
 
 
 # Limitations and potential enhancements
-Dependency  : SQL Analyzer and AIP 8.3.3
-Limitation :  Db2oraclemigration will scan db2 *.sql file only
+Dependency : SQL Analyzer, & JEE Analyzer and AIP 8.3.3
+Limitation : Db2oraclemigration will scan db2 *.sql ,*.java , *.properties file only as per parse definition Xml file.
 
 Below Db2oraclemigration file extension is for code reference and modernization support only.
 
