@@ -128,3 +128,6 @@ Below Db2oraclemigration file extension is for code reference and modernization 
 
 Version 2.3.2 Release Notes
 Removed distribution parameters  in metric files
+
+Version 2.5.0 Release Notes
+Added Java file and properties file search.
