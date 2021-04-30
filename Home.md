@@ -8,7 +8,21 @@ This extension adds support for **DB2** .sql file.
 It manages the following aspects:
 * Create property for the code line to address the modified specification of DB2 to Oracle 
 * Application reference pattern  ***.sql**  file
-* Reference pattern  pre-defined in  xml config  file of the extension. 
+* Reference pattern  pre-defined in  xml config  file search tag of the extension. 
+  Define the following in config 
+	* RegexPattern (Default)
+        * propertyname (pre-defined in the extension) 
+        * Rulename(pre-defined in the extension) 
+
+Support for ..**.java files
+Reference pattern  pre-defined in  xml config  file javafileSearch tag of the extension. 
+  Define the following in config 
+	* RegexPattern (Default)
+        * propertyname (pre-defined in the extension) 
+        * Rulename(pre-defined in the extension) 
+
+Support for ..**.properties files
+Reference pattern  pre-defined in  xml config  file propertiesfileSearch tag of the extension. 
   Define the following in config 
 	* RegexPattern (Default)
         * propertyname (pre-defined in the extension) 
