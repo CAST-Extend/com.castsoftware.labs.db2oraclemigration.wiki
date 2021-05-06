@@ -23,10 +23,10 @@ Reference pattern  pre-defined in  xml config  file javafileSearch tag of the ex
 
 Support for ..**.properties files
 Reference pattern  pre-defined in  xml config  file propertiesfileSearch tag of the extension. 
-  Define the following in config 
-	* RegexPattern (Default)
-        * propertyname (pre-defined in the extension) 
-        * Rulename(pre-defined in the extension) 
+ *  Define the following in config 
+* 	* RegexPattern (Default)
+*         * propertyname (pre-defined in the extension) 
+*         * Rulename(pre-defined in the extension) 
 
 It manages the following aspects:
 * Create property for following DB2 Ref in sql code to help oracle code specification:
