@@ -140,8 +140,11 @@ Below Db2oraclemigration file extension is for code reference and modernization 
 ## Version 2.3.1 Release Notes
 *  Rules and property attached to specific sql script object instead of source file.
 
-Version 2.3.2 Release Notes
-Removed distribution parameters  in metric files
+## Version 2.3.2 Release Notes
+*  Removed distribution parameters  in metric files
 
-Version 2.5.1 Release Notes
-Added Java file and properties file search.
+## Version 2.5.1 Release Notes
+*  Added Java file and properties file search.
+
+## Version 2.5.2 Release Notes
+*  Property display bug fixed.
