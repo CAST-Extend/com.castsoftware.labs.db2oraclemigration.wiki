@@ -7,7 +7,7 @@ The extension is published under GNU LGPL v3 open source license
 This extension adds support for **DB2** .sql , *.java , *.properties file.
 It manages the following aspects:
 * Create property for the code line to address the modified specification of DB2 to Oracle 
-* Application reference pattern  ***.sql**  file
+* Application reference pattern  ***.sql** ,***.java** , ***.properties** files
 * Reference pattern  pre-defined in  xml config  file search tag (for SQL files) of the extension. 
  
 Support for ..**.java files
