@@ -15,29 +15,30 @@ It manages the following aspects:
       * 	Rulename(pre-defined in the extension) 
 
 Support for ..**.java files
-Reference pattern  pre-defined in  xml config  file javafileSearch tag of the extension. 
-  * Define the following in config 
+Reference pattern pre-defined in  XML config file javafileSearch tag of the extension. 
+ *  Define the following in config 
 * 	RegexPattern (Default)
 * 	propertyname (pre-defined in the extension) 
 * 	Rulename(pre-defined in the extension) 
 
+
 Support for ..**.properties files
-Reference pattern  pre-defined in  xml config  file propertiesfileSearch tag of the extension. 
+Reference pattern pre-defined in xml config file propertiesfileSearch tag of the extension. 
  *  Define the following in config 
 * 	RegexPattern (Default)
 * 	propertyname (pre-defined in the extension) 
 * 	Rulename(pre-defined in the extension) 
 
 It manages the following aspects:
-* Create property for following DB2 Ref in sql code to help oracle code specification:
-  - Modified Built In functions between DB2 & Oracle
+* Create a property for following DB2 Ref in SQL code to help oracle code specification:
+  - Modified Built-In functions between DB2 & Oracle
   - Modified Data Types  between DB2 & Oracle
     Modified language expressions between DB2 & Oracle
    
 
   
 # In what situation should you install this extension?
-This extension is client specific User community extension,  When your  application needs DB2 to Oracle migration, and has **.SQL** file especially need to capture listed of code lines need to be refactored during migration progress and sizing.
+This extension is a client-specific User community extension,  When your application needs DB2 to Oracle migration and has **.SQL** file especially need to capture list of code lines that need to be refactored during migration progress and sizing.
 
 ## Use cases
 
