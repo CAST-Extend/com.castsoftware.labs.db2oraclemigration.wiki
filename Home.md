@@ -11,12 +11,12 @@ It manages the following aspects:
 * Reference pattern  pre-defined in  xml config  file search tag of the extension. 
  * Define the following in config 
 * 	RegexPattern (Default)
-      * 	propertyname (pre-defined in the extension) 
-      * 	Rulename(pre-defined in the extension) 
+* 	propertyname (pre-defined in the extension) 
+* 	Rulename(pre-defined in the extension) 
 
 Support for ..**.java files
 Reference pattern pre-defined in  XML config file javafileSearch tag of the extension. 
-  Define the following in config 
+  > Define the following in config 
 * 	RegexPattern (Default)
 * 	propertyname (pre-defined in the extension) 
 * 	Rulename(pre-defined in the extension) 
@@ -24,7 +24,7 @@ Reference pattern pre-defined in  XML config file javafileSearch tag of the exte
 
 Support for ..**.properties files
 Reference pattern pre-defined in xml config file propertiesfileSearch tag of the extension. 
-   > > Define the following in config 
+  > Define the following in config 
 * 	RegexPattern (Default)
 * 	propertyname (pre-defined in the extension) 
 * 	Rulename(pre-defined in the extension) 
@@ -38,14 +38,14 @@ It manages the following aspects:
 
   
 # In what situation should you install this extension?
-This extension is a client-specific User community extension,  When your application needs DB2 to Oracle migration and has **.SQL** file especially need to capture list of code lines that need to be refactored during migration progress and sizing.
+This extension is a client-specific User community extension,  When your application needs DB2 to Oracle migration and has **.SQL** file especially need to capture a list of code lines that need to be refactored during migration progress and sizing.
 
 ## Use cases
 
 This extension provides the following support:
 * **Knowledge Discovery** : a green tick indicates that Impact Analysis within Enlighten is supported, as far as links accuracy permits
 * **Sizing**: a green tick indicates that the quality model can measure technical sizes
-* **Quality**: a green tick indicates that a minimum set of code Migration bookmark Rules category exists and need manual attention.
+* **Quality**: a green tick indicates that a minimum set of code Migration bookmark Rules category exists and needs manual attention.
 
 | Knowledge Discovery | FP count  | Sizing | Quality |
 |:-------------------:|:---------:|:------:|:-------:|
@@ -54,7 +54,7 @@ This extension provides the following support:
 
 # DB2  versions compatibility
 
-This extension is compatible with following versions :
+This extension is compatible with the following versions :
 
 |  version   | Supported | Comment |
 | -----------------------------|:---------:|:--------|
