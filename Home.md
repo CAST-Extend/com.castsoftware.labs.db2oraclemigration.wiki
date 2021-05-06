@@ -12,6 +12,7 @@ It manages the following aspects:
 
 Support for Db2 ..**.sql files
 Reference pattern pre-defined in  XML config file Search tag of the extension. 
+
 Support for ..**.java files
 Reference pattern pre-defined in  XML config file javafileSearch tag of the extension. 
  
