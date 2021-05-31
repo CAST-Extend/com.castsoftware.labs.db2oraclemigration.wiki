@@ -143,3 +143,6 @@ Below Db2oraclemigration file extension is for code reference and modernization 
 
 ## Version 2.5.2 Release Notes
 *  Property display bug fixed.
+
+## Version 2.5.3 Release Notes
+*  Patterns kept same for all the searches.
