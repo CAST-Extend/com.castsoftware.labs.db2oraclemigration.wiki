@@ -4,10 +4,10 @@ Welcome to the com.castsoftware.labs.db2oraclemigration wiki!
 The extension is published under GNU LGPL v3 open source license
 
 # Introduction
-This extension adds support for **DB2** .sql , *.java , *.properties file.
+This extension adds support for **DB2** .sql , *.java , *.properties file, shell and perl scripts.
 It manages the following aspects:
 * Create property for the code line to address the modified specification of DB2 to Oracle 
-* Application reference pattern  ***.sql** ,***.java** , ***.properties** files
+* Application reference pattern  ***.sql** ,***.java** , ***.properties**, shell and perl files
 * Reference pattern  pre-defined in  xml config  file  of the extension. 
 
 Support for Db2 ..**.sql files
@@ -16,7 +16,7 @@ Reference pattern pre-defined in  XML config file Search tag of the extension.
 Support for ..**.java files
 Reference pattern pre-defined in  XML config file javafileSearch tag of the extension. 
  
-Support for ..**.properties files
+Support for ..**.properties, shell and perl files
 Reference pattern pre-defined in xml config file propertiesfileSearch tag of the extension. 
   > Define the following in config 
 * 	RegexPattern (Default)
@@ -146,3 +146,6 @@ Below Db2oraclemigration file extension is for code reference and modernization 
 
 ## Version 2.5.3 Release Notes
 *  Patterns kept same for all the searches.
+
+## Version 2.5.4 Release Notes
+*  Support of shell and perl scripts.
