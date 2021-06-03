@@ -149,3 +149,6 @@ Below Db2oraclemigration file extension is for code reference and modernization 
 
 ## Version 2.5.4 Release Notes
 *  Support of shell and perl scripts.
+
+## Version 2.5.5 Release Notes
+*  Only SQL.PROPERTIES files are scanned.
