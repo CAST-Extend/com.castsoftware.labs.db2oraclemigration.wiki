@@ -4,35 +4,44 @@ Welcome to the com.castsoftware.labs.db2Postgresqlmigration wiki!
 The extension is published under GNU LGPL v3 open source license
 
 # Introduction
-This extension adds support for **DB2** .sql , *.java , *.properties file, shell and perl scripts.
+This extension adds support for **Db2** .sql , *.java , *.properties file, Shell and COBOL programs.
 It manages the following aspects:
 * Create property for the code line to address the modified specification of DB2 to Postgresql 
 * Application reference pattern  ***.sql** ,***.java** , ***.properties**, shell and perl files
-* Reference pattern  pre-defined in  xml config  file  of the extension. 
+* Reference patterns are pre-defined in `parsedefine.xml` available at the root of the extension.
+
+Details of pre-defined reference patterns:   
 
 Support for Db2 ..**.sql files
-Reference pattern pre-defined in  XML config file Search tag of the extension. 
+Reference pattern pre-defined in `<Search>` tag of the extension. 
 
-Support for ..**.java files
-Reference pattern pre-defined in  XML config file javafileSearch tag of the extension. 
+Support for ..**.java files   
+Reference pattern pre-defined in `<javafileSearch>` tag of the extension. 
+
+Support for COBOL source files (search by type)  
+Reference pattern pre-defined in `<cobSearch>` tag of the extension. 
  
-Support for ..**.properties, shell and perl files
-Reference pattern pre-defined in xml config file propertiesfileSearch tag of the extension. 
+Support for ..**.properties and shell files    
+Reference pattern pre-defined in `<propertiesfileSearch>` tag of the extension. 
+
   > Define the following in config 
 * 	RegexPattern (Default)
 * 	propertyname (pre-defined in the extension) 
 * 	Rulename(pre-defined in the extension) 
 
 It manages the following aspects:
-* Create a property for following DB2 Ref in SQL code to help Postgresql code specification:
-  - Modified Built-In functions between DB2 & Postgresql
-  - Modified Data Types  between DB2 & Postgresql
-    Modified language expressions between DB2 & Postgresql
+* Create a property for following Db2 Ref in SQL code to help Postgresql code specification:
+  - Modified Built-In functions between Db2 & Postgresql
+  - Modified Data Types  between Db2 & Postgresql
+  - Modified language expressions between Db2 & Postgresql
    
 
   
 # In what situation should you install this extension?
-This extension is a client-specific User community extension,  When your application needs DB2 to Postgresql migration and has **.SQL** file especially need to capture a list of code lines that need to be refactored during migration progress and sizing.
+This extension is a client-specific User community extension, to be used when application needs Db2 to Postgresql migration.  
+The analysis results provides the code lines that need to be refactored during migration process.     
+By default, these results are available as rules violations in CAST AIP Engineering Dashboard.  
+Potentially these results can be extracted to Excel or other formats for further consumption.       
 
 ## Use cases
 
@@ -52,17 +61,15 @@ This extension is compatible with the following versions :
 
 |  version   | Supported | Comment |
 | -----------------------------|:---------:|:--------|
-| IBM DB2 for LUW, z/OS and OS/400 11.x, 10.x, 9.x, 8.x and 7.x      |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |   |
-| Postgresql 13.x, 12.x, 11.x, 10.x and 9.x     |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |   |
+| IBM Db2 for LUW, z/OS and OS/400 11.x, 10.x, 9.x, 8.x and 7.x      |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |   |
+| PostgreSQL 13.x, 12.x, 11.x, 10.x and 9.x     |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |   |
 
 # CAST AIP compatibility
 
 This extension is compatible with all AIP versions from 8.3.3 + and will be also in future versions.
-It relies on Extension SDK API, and comes with its own AIP upgrade (backward compatible)
+It relies on Extension SDK API, and comes with its own AIP upgrade (backward compatible)   
 
 # Supported DBMS servers
-
-This extension is compatible with the following DBMS servers (hosting the Analysis Service):
 
 This extension is compatible with the following DBMS servers (hosting the Analysis Service):
 
@@ -123,8 +130,8 @@ None
 
 
 # Limitations and potential enhancements
-Dependency : SQL Analyzer, & JEE Analyzer and AIP 8.3.3
-Limitation : Db2Postgresqlmigration will scan db2 *.sql ,*.java , *.properties file only as per parse definition Xml file.
+Dependency : SQL Analyzer , Mainframe Analyzers, SHELL Analyzer & JEE Analyzer and AIP 8.3.3
+Limitation : Db2Postgresqlmigration will scan db2 *.sql , .cob, .cbl, ... COBOL programs, *.java , *.properties , SHELL files only.   
 
 Below Db2Postgresqlmigration file extension is for code reference and modernization support only.
 
