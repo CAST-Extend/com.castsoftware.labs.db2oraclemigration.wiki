@@ -82,7 +82,6 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 # Configuration instructions
 
 Once registered (Manage Extension with Server Manager), this extension process .SQL Db2Postgresql migration after analysis in Application unit.
-![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.db2oraclemigration/master/ibmdb.png)
 
 * Save settings
 
