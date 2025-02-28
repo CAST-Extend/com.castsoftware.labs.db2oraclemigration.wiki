@@ -4,7 +4,7 @@ Welcome to the com.castsoftware.labs.db2Postgresqlmigration wiki!
 The extension is published under GNU LGPL v3 open source license
 
 # Introduction
-This extension adds support for **Db2** .sql , *.java , *.properties file, Shell and COBOL programs.
+This extension adds support for **Db2** .sql , *.java , *.properties file.
 It manages the following aspects:
 * Create property for the code line to address the modified specification of DB2 to Postgresql 
 * Application reference pattern  ***.sql** ,***.java** , ***.properties**, shell and perl files
@@ -18,9 +18,6 @@ Reference pattern pre-defined in `<Search>` tag of the extension.
 Support for ..**.java files   
 Reference pattern pre-defined in `<javafileSearch>` tag of the extension. 
 
-Support for COBOL source files (search by type)  
-Reference pattern pre-defined in `<cobSearch>` tag of the extension. 
- 
 Support for ..**.properties and shell files    
 Reference pattern pre-defined in `<propertiesfileSearch>` tag of the extension. 
 
@@ -30,15 +27,15 @@ Reference pattern pre-defined in `<propertiesfileSearch>` tag of the extension.
 * 	Rulename(pre-defined in the extension) 
 
 It manages the following aspects:
-* Create a property for following Db2 Ref in SQL code to help Postgresql code specification:
-  - Modified Built-In functions between Db2 & Postgresql
-  - Modified Data Types  between Db2 & Postgresql
-  - Modified language expressions between Db2 & Postgresql
+* Create a property for following Db2 Ref in SQL code to help Oracle code specification:
+  - Modified Built-In functions between Db2 & Oracle 
+  - Modified Data Types  between Db2 & Oracle 
+  - Modified language expressions between Db2 & Oracle 
    
 
   
 # In what situation should you install this extension?
-This extension is a client-specific User community extension, to be used when application needs Db2 to Postgresql migration.  
+This extension is a client-specific User community extension, to be used when application needs Db2 to Oracle migration.  
 The analysis results provides the code lines that need to be refactored during migration process.     
 By default, these results are available as rules violations in CAST AIP Engineering Dashboard.  
 Potentially these results can be extracted to Excel or other formats for further consumption.       
@@ -130,9 +127,7 @@ None
 
 # Limitations and potential enhancements
 Dependency : SQL Analyzer , Mainframe Analyzers, SHELL Analyzer & JEE Analyzer and AIP 8.3.3
-Limitation : Db2Postgresqlmigration will scan db2 *.sql , .cob, .cbl, ... COBOL programs, *.java , *.properties , SHELL files only.   
-
-Below Db2Postgresqlmigration file extension is for code reference and modernization support only.
+Limitation : Db2Postgresqlmigration will scan db2 *.sql ,  *.java , *.properties  only.   
 
 
 # Versions
