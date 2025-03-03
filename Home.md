@@ -1,13 +1,13 @@
-Welcome to the com.castsoftware.labs.db2Postgresqlmigration wiki!
+Welcome to the com.castsoftware.labs.db2oraclemigration wiki!
 
 >Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.        
 The extension is published under GNU LGPL v3 open source license
 
 # Introduction
-This extension adds support for **Db2** .sql , *.java , *.properties file.
+This extension adds support for **Db2** .sql , *.java , *.properties file and Cobol/JCL Sql queries/
 It manages the following aspects:
-* Create property for the code line to address the modified specification of DB2 to Postgresql 
-* Application reference pattern  ***.sql** ,***.java** , ***.properties**, shell and perl files
+* Create property for the code line to address the modified specification of DB2 to oracle 
+* Application reference pattern  ***.sql** ,***.java** , ***.properties**, shell and perl files, cobol/jcl sql queries.
 * Reference patterns are pre-defined in `parsedefine.xml` available at the root of the extension.
 
 Details of pre-defined reference patterns:   
@@ -20,6 +20,9 @@ Reference pattern pre-defined in `<javafileSearch>` tag of the extension.
 
 Support for ..**.properties and shell files    
 Reference pattern pre-defined in `<propertiesfileSearch>` tag of the extension. 
+
+Support for ..**.COBOL and JCL SQL Queris
+Reference pattern pre-defined in `<cobSearch>` tag of the extension. 
 
   > Define the following in config 
 * 	RegexPattern (Default)
@@ -59,7 +62,7 @@ This extension is compatible with the following versions :
 |  version   | Supported | Comment |
 | -----------------------------|:---------:|:--------|
 | IBM Db2 for LUW, z/OS and OS/400 11.x, 10.x, 9.x, 8.x and 7.x      |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |   |
-| PostgreSQL 13.x, 12.x, 11.x, 10.x and 9.x     |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |   |
+| oracle 13.x, 12.x, 11.x, 10.x and 9.x     |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |   |
 
 # CAST AIP compatibility
 
@@ -78,7 +81,7 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 
 # Configuration instructions
 
-Once registered (Manage Extension with Server Manager), this extension process .SQL Db2Postgresql migration after analysis in Application unit.
+Once registered (Manage Extension with Server Manager), this extension process .SQL Db2oracle migration after analysis in Application unit.
 
 * Save settings
 
@@ -96,12 +99,12 @@ Extension  will work  at application level (after all analyzers)
    
 
 * Check Application Unit content
-   ![](https://github.com/CAST-Extend/com.castsoftware.labs.db2Postgresqlmigration/blob/master/log.png)
+   ![](https://github.com/CAST-Extend/com.castsoftware.labs.db2oraclemigration/blob/master/log.png)
   * properties created will be reported in the log. The content will also reflect this.
     
 
 # What results can you expect?
-Support for Postgresql Db2 migration and code reference line
+Support for oracle Db2 migration and code reference line
 ![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.db2oraclemigration/master/dashboard.png)
 
 ## List of custom objects: 
@@ -109,15 +112,15 @@ None
 ## List of links between custom objects:
 None
 ## Sample graphical view in Enlighten:
-![](https://github.com/CAST-Extend/com.castsoftware.labs.db2Postgresqlmigration/blob/master/fetchCapture.PNG)
+![](https://github.com/CAST-Extend/com.castsoftware.labs.db2oraclemigration/blob/master/fetchCapture.PNG)
 
 ## List of quality rules 
 *  Built-in SQL Functions need to be refactored.
-*  Converting SQL language elements variations from DB2 to Postgresql.
+*  Converting SQL language elements variations from DB2 to oracle.
 *  Datetime interval expressions need to be refactored.
-*  Data Types variations  from DB2 to Postgresql.
-*  SELECT Statements from DB2 to Postgresql need to be refactored.
-*  CREATE TABLE statement from DB2 to Postgresql need to be refactored
+*  Data Types variations  from DB2 to oracle.
+*  SELECT Statements from DB2 to oracle need to be refactored.
+*  CREATE TABLE statement from DB2 to oracle need to be refactored
 
 
 # Known issues
@@ -127,9 +130,12 @@ None
 
 # Limitations and potential enhancements
 Dependency : SQL Analyzer , Mainframe Analyzers, SHELL Analyzer & JEE Analyzer and AIP 8.3.3
-Limitation : Db2Postgresqlmigration will scan db2 *.sql ,  *.java , *.properties  only.   
+Limitation : Db2oraclemigration will scan db2 *.sql ,  *.java , *.properties  only.   
 
 
 # Versions
 
 ## Version 1.0.0 Release Notes
+
+## Version 2.5.7 Release Notes
+Added support to Cobol and JCL SQL Queries
