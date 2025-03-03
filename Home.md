@@ -196,8 +196,7 @@ Dependency : SQL Analyzer , Mainframe Analyzers, SHELL Analyzer & JEE Analyzer a
 Limitation : Db2oraclemigration will scan db2 *.sql ,  *.java , *.properties  only.   
 
 <a name="rn"></a>
-
-# Versions
+# Release Notes
 
 ## Version 1.0.0 Release Notes
 
