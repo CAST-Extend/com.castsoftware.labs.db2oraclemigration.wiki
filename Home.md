@@ -28,10 +28,10 @@ The extension is published under GNU LGPL v3 open source license
 
 
 # Introduction
-This extension adds support for **Db2** .sql , *.java , *.properties file and Cobol/JCL Sql queries/
+This extension adds support for **Db2** .sql , *.java , *.properties file and Cobol Sql queries/
 It manages the following aspects:
 * Create property for the code line to address the modified specification of DB2 to oracle 
-* Application reference pattern  ***.sql** ,***.java** , ***.properties**, shell and perl files, cobol/jcl sql queries.
+* Application reference pattern  ***.sql** ,***.java** , ***.properties**, shell and perl files, cobol sql queries.
 * Reference patterns are pre-defined in `parsedefine.xml` available at the root of the extension.
 
 Details of pre-defined reference patterns:   
@@ -201,7 +201,7 @@ Limitation : Db2oraclemigration will scan db2 *.sql ,  *.java , *.properties  on
 ## Version 1.0.0 Release Notes
 
 ## Version 2.5.7 Release Notes
-Added support to Cobol and JCL SQL Queries
+Added support to Cobol SQL Queries
 
 ## Version 2.5.8 Release Notes
 Improved processing efficiency
