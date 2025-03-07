@@ -202,3 +202,6 @@ Limitation : Db2oraclemigration will scan db2 *.sql ,  *.java , *.properties  on
 
 ## Version 2.5.7 Release Notes
 Added support to Cobol and JCL SQL Queries
+
+## Version 2.5.8 Release Notes
+Improved processing efficiency
