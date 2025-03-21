@@ -205,3 +205,6 @@ Added support to Cobol SQL Queries
 
 ## Version 2.5.8 Release Notes
 Improved processing efficiency
+
+## Version 2.5.9 Release Notes
+Added Linux Compatibility
